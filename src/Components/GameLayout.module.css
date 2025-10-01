@@ -1,0 +1,23 @@
+.game {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	padding: 20px;
+	font-family: Arial, sans-serif;
+}
+
+.restartButton {
+	padding: 10px 20px;
+	font-size: 16px;
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background-color 0.3s;
+}
+
+.restartButton:hover {
+	background-color: #0056b3;
+}
